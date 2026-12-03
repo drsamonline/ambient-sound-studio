@@ -193,6 +193,12 @@ cd ambient-sound-studio
 open index.html          # macOS
 # xdg-open index.html    # Linux
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="ambient-sound-studio — A private, offline ambient sound mixer in a single HTML file — 25 synthesised layers, 36 presets and WAV/Opus export." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
